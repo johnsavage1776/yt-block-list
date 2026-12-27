@@ -1,3 +1,4 @@
 
 youtube.com##ytd-rich-item-renderer:has-text("MrBeast")
 youtube.com##ytd-rich-item-renderer:has-text("MeidasTouch")
+youtube.com##ytd-rich-item-renderer:has-text("Jack Cocchiarella")

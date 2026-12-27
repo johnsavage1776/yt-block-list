@@ -1,6 +1,6 @@
 youtube.com##ytd-rich-shelf-renderer:has-text("Shorts")
 
-youtube.com##ytd-rich-item-renderer:has-text("FAFO")
+youtube.com##ytd-rich-item-renderer:has-text("panicking")
 youtube.com##ytd-rich-item-renderer:has-text("Than You Think")
 youtube.com##ytd-rich-item-renderer:has-text("than you think")
 youtube.com##ytd-rich-item-renderer:has-text("Nobody Is Talking About")

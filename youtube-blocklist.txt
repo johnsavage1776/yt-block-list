@@ -1,10 +1,13 @@
+# SHORTS
 youtube.com##ytd-rich-shelf-renderer:has-text("Shorts")
 
+# HOT TAKES
 youtube.com##ytd-rich-item-renderer:has-text("panicking")
 youtube.com##ytd-rich-item-renderer:has-text("Than You Think")
 youtube.com##ytd-rich-item-renderer:has-text("than you think")
 youtube.com##ytd-rich-item-renderer:has-text("Nobody Is Talking About")
 
+# CHANNELS
 youtube.com##ytd-rich-item-renderer:has-text("MrBeast")
 youtube.com##ytd-rich-item-renderer:has-text("New York Angelo")
 youtube.com##ytd-rich-item-renderer:has-text("A Homestead Journey")

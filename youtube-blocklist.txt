@@ -8,6 +8,8 @@ youtube.com##ytd-rich-item-renderer:has-text("Than You Think")
 youtube.com##ytd-rich-item-renderer:has-text("than you think")
 youtube.com##ytd-rich-item-renderer:has-text("Nobody Is Talking About")
 youtube.com##ytd-rich-item-renderer:has-text("nobody is talking about")
+youtube.com##ytd-rich-item-renderer:has-text("What They Don't Tell You")
+youtube.com##ytd-rich-item-renderer:has-text("what they don't tell you")
 
 # CHANNELS
 youtube.com##ytd-rich-item-renderer:has-text("MrBeast")

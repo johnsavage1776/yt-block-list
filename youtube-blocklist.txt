@@ -1,7 +1,7 @@
 # SHORTS
 youtube.com##ytd-rich-shelf-renderer:has-text("Shorts")
 
-# HOT TAKES
+# HISTRIONIC NPCS
 youtube.com##ytd-rich-item-renderer:has-text("DESTROYED")
 youtube.com##ytd-rich-item-renderer:has-text("Panicking")
 youtube.com##ytd-rich-item-renderer:has-text("panicking")
@@ -11,6 +11,7 @@ youtube.com##ytd-rich-item-renderer:has-text("Nobody Is Talking About")
 youtube.com##ytd-rich-item-renderer:has-text("nobody is talking about")
 youtube.com##ytd-rich-item-renderer:has-text("What They Don't Tell You")
 youtube.com##ytd-rich-item-renderer:has-text("what they don't tell you")
+youtube.com##ytd-rich-item-renderer:has-text("THIS CHANGES EVERYTHING")
 
 # CHANNELS
 youtube.com##ytd-rich-item-renderer:has-text("MrBeast")

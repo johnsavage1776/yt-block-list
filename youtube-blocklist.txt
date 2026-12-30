@@ -12,6 +12,7 @@ youtube.com##ytd-rich-item-renderer:has-text("nobody is talking about")
 youtube.com##ytd-rich-item-renderer:has-text("What They Don't Tell You")
 youtube.com##ytd-rich-item-renderer:has-text("what they don't tell you")
 youtube.com##ytd-rich-item-renderer:has-text("THIS CHANGES EVERYTHING")
+youtube.com##ytd-rich-item-renderer:has-text("Feminism")
 
 # CHANNELS
 youtube.com##ytd-rich-item-renderer:has-text("MrBeast")

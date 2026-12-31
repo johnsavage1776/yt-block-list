@@ -2,8 +2,7 @@
 youtube.com##ytd-rich-shelf-renderer:has-text("Shorts")
 
 # PLAYABLES
-youtube.com##ytd-rich-section-renderer:has(a[href*="/playables"])
-# youtube.com##ytd-rich-section-renderer:has("playables")
+www.youtube.com##ytd-rich-section-renderer:has(a[href*="/playables"])
 
 # HISTRIONIC NPCs
 youtube.com##ytd-rich-item-renderer:has-text("DESTROYED")

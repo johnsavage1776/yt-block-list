@@ -1,10 +1,3 @@
-# SHORTS
-youtube.com##ytd-rich-shelf-renderer:has-text("Shorts")
-
-# PLAYABLES
-www.youtube.com##ytd-rich-section-renderer:has-text(Playables)
-
-# HISTRIONIC NPCs
 youtube.com##ytd-rich-item-renderer:has-text("DESTROYED")
 youtube.com##ytd-rich-item-renderer:has-text("Panicking")
 youtube.com##ytd-rich-item-renderer:has-text("panicking")

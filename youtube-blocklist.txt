@@ -1,3 +1,6 @@
+youtube.com##ytd-rich-item-renderer:has-text("TRUMP")
+youtube.com##ytd-rich-item-renderer:has-text("Trump")
+youtube.com##ytd-rich-item-renderer:has-text("trump")
 youtube.com##ytd-rich-item-renderer:has-text("DESTROYED")
 youtube.com##ytd-rich-item-renderer:has-text("Panicking")
 youtube.com##ytd-rich-item-renderer:has-text("panicking")
